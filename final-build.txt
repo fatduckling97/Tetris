@@ -1,0 +1,10 @@
+
+  Board.cpp
+  BoardRenderer.cpp
+  Game.cpp
+  main.cpp
+  PixelFont.cpp
+  Piece.cpp
+  Resource.cpp
+  Generating Code...
+  Tetris.vcxproj -> C:\Users\fcel2\source\repos\Tetris\x64\Debug\Tetris.exe

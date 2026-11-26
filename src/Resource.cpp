@@ -3,7 +3,6 @@
 
 
 Resource::Resource()
-	: m_textures()
 {
 
 }

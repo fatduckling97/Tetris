@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup Label="ProjectConfigurations">
     <ProjectConfiguration Include="Debug|Win32">
@@ -152,6 +152,9 @@
     <ClInclude Include="include\Board.hpp" />
     <ClInclude Include="include\BoardRenderer.hpp" />
     <ClInclude Include="include\Game.hpp" />
+    <ClInclude Include="include\Layout.hpp" />
+    <ClInclude Include="include\PixelFont.hpp" />
+    <ClInclude Include="include\Piece.hpp" />
     <ClInclude Include="include\Resource.hpp" />
   </ItemGroup>
   <ItemGroup>
@@ -159,6 +162,8 @@
     <ClCompile Include="src\BoardRenderer.cpp" />
     <ClCompile Include="src\Game.cpp" />
     <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\PixelFont.cpp" />
+    <ClCompile Include="src\Piece.cpp" />
     <ClCompile Include="src\Resource.cpp" />
   </ItemGroup>
   <ItemGroup>
